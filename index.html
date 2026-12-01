@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#17291f"><meta name="description" content="Layan Alharbi — Artificial Intelligence, Technology, and Selected Projects."><title>Layan Alharbi — AI & Technology</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Markazi+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--forest:#17291f;--forest2:#243d2d;--sage:#9eae91;--moss:#667d5b;--cream:#f3f0e6;--paper:#e9e6d9;--clay:#b9785c;--ink:#203328;--muted:#6d786c;--line:rgba(32,51,40,.16);--white:#fffdf6;--serif:"Playfair Display",Georgia,serif;--sans:Manrope,Arial,sans-serif;--arabic:"IBM Plex Sans Arabic",Tahoma,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:20;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.15'/%3E%3C/svg%3E")}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1200px,90%);margin:auto}
@@ -59,6 +59,27 @@ body[dir=rtl] .card-meta{right:auto;left:2%}body[dir=rtl] .card-ai{left:auto;rig
  .card-meta{width:70%;right:0;top:0}.card-ai{width:74%;left:0;top:38%}.card-work{width:72%;right:0;bottom:0}
  body[dir=rtl] .card-meta{left:0}body[dir=rtl] .card-ai{right:0}body[dir=rtl] .card-work{left:0}
 }
+
+/* Arabic editorial typography: Markazi Text for expressive headings, IBM Plex for readable UI */
+:root{--arabic-display:"Markazi Text","Noto Naskh Arabic",serif}
+body[dir=rtl] .hero h1,
+body[dir=rtl] .section h2,
+body[dir=rtl] .garden-card h2,
+body[dir=rtl] .project h3,
+body[dir=rtl] .contact h2,
+body[dir=rtl] .edu-card h3,
+body[dir=rtl] .skill-intro{
+  font-family:var(--arabic-display);
+  font-weight:500;
+  letter-spacing:0;
+}
+body[dir=rtl] .hero h1{font-size:clamp(70px,8.5vw,124px);line-height:.98}
+body[dir=rtl] .section h2{line-height:1.08}
+body[dir=rtl] .garden-card h2{font-size:30px;line-height:1.08}
+body[dir=rtl] .project h3{font-size:34px;line-height:1.08}
+body[dir=rtl] .contact h2{font-size:clamp(62px,9vw,112px);line-height:.98}
+body[dir=rtl] .edu-card h3{font-size:32px}
+body[dir=rtl] .skill-intro{font-size:40px;line-height:1.25}
 </style></head>
 <body dir="ltr"><header class="topbar" id="topbar"><div class="wrap nav"><a class="logo" href="#home"><span class="logo-mark">✳</span><span>LAYAN<i>.</i></span></a><nav class="navlinks"><a href="#about" data-en="Profile" data-ar="نبذة">Profile</a><a href="#expertise" data-en="Expertise" data-ar="المهارات">Expertise</a><a href="#work" data-en="Selected work" data-ar="الأعمال">Selected work</a><a href="#journey" data-en="Journey" data-ar="المسيرة">Journey</a></nav><div class="navright"><span class="availability" data-en="OPEN TO OPPORTUNITIES" data-ar="متاحة للفرص">OPEN TO OPPORTUNITIES</span><button class="lang" id="langBtn">العربية</button></div></div></header>
 <main><section class="hero" id="home"><div class="wrap hero-grid"><div><div class="eyebrow" data-en="Information Technology · Artificial Intelligence" data-ar="تقنية المعلومات · الذكاء الاصطناعي">Information Technology · Artificial Intelligence</div><h1 data-en="Layan<br><em>Alharbi.</em>" data-ar="ليان<br><em>الحربي.</em>">Layan<br><em>Alharbi.</em></h1><p class="hero-copy" data-en="Information Technology student focused on Artificial Intelligence, intelligent systems, and thoughtful digital experiences." data-ar="طالبة تقنية معلومات مهتمة بالذكاء الاصطناعي والأنظمة الذكية وتطوير تجارب رقمية مدروسة.">I shape intelligent ideas into thoughtful digital experiences. Exploring the intersection of Artificial Intelligence, software engineering, and human-centered technology.</p><div class="hero-actions"><a class="pill primary" href="#work" data-en="Explore selected work ↗" data-ar="اكتشف أعمالي ↗">Explore selected work ↗</a><a class="pill" href="mailto:layanalharbi004@gmail.com" data-en="Start a conversation ↗" data-ar="لنتواصل ↗">Start a conversation ↗</a></div></div><div class="hero-art">
